@@ -1,0 +1,10 @@
+.env
+/generated/prisma
+node_modules/
+/build
+/dist
+*.tgz
+*.tar.gz
+.npm
+dist
+build/

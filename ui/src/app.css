@@ -1,0 +1,50 @@
+/* Reset styles */
+.app-container {
+    margin: 0;
+    padding: 0;
+}
+
+/* Header styles */
+.app-header {
+    background-color: #dc3545;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin: 0;
+    padding: 0;
+}
+
+/* Toolbar section */
+.app-toolbar {
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #c82333;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Toolbar content */
+.app-toolbar-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* App title */
+.app-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Main content area */
+.app-main {
+    padding-top: 70px;
+}

@@ -1,0 +1,38 @@
+{
+  "name": "sensoteq",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "api/index.js",
+  "scripts": {
+    "migrate": "npx prisma migrate dev --name init && npx prisma generate",
+    "build": "cd ui && vite build",
+    "start": "concurrently \"node api/index.js\" \"cd ui && npx vite\"",
+    "start-ui": "cd ui && npx vite",
+    "start-api": "node api/index.js",
+    "dev": "concurrently \"nodemon api/index.js\" \"cd ui && npx vite\"",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md,yml}\" "
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^6.19.0",
+    "@tanstack/react-query": "5.90.10",
+    "@types/react-dom": "^19.2.3",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-scripts": "^5.0.1",
+    "sqlite3": "^5.1.7",
+    "vite": "^7.2.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.11",
+    "prettier": "^3.6.2",
+    "prisma": "^6.19.0"
+  }
+}
